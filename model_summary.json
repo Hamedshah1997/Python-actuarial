@@ -1,0 +1,218 @@
+{
+  "file": "/Users/HamedShah/Downloads/Homeowners.xlsx",
+  "total_sheets": 3,
+  "sheets": {
+    "UserInterface": {
+      "type": "Input",
+      "dimensions": "A1:B14",
+      "total_populated_cells": 24,
+      "formula_cells": 1,
+      "hardcoded_value_cells": 23,
+      "formulas": [
+        {
+          "cell": "B14",
+          "formula": "=Calculations!B15"
+        }
+      ],
+      "cross_sheet_references": [
+        {
+          "cell": "B14",
+          "formula": "=Calculations!B15",
+          "references": [
+            [
+              "Calculations",
+              "B15"
+            ]
+          ]
+        }
+      ],
+      "named_range_references": [
+        {
+          "cell": "B14",
+          "formula": "=Calculations!B15",
+          "named_ranges_used": [
+            "B15"
+          ]
+        }
+      ]
+    },
+    "Calculations": {
+      "type": "Calculation",
+      "dimensions": "A1:B15",
+      "total_populated_cells": 26,
+      "formula_cells": 11,
+      "hardcoded_value_cells": 15,
+      "formulas": [
+        {
+          "cell": "B3",
+          "formula": "=IF(i_AOI<=500000,VLOOKUP(i_AOI,t_AOI,2,TRUE),VLOOKUP(i_AOI,t_AOI,2,TRUE)+ROUNDUP((i_AOI-500000)/15000,0)*0.03)"
+        },
+        {
+          "cell": "B4",
+          "formula": "=VLOOKUP(i_Territory,t_Territory,2,FALSE)"
+        },
+        {
+          "cell": "B5",
+          "formula": "=VLOOKUP(i_Protection,t_Protection,MATCH(i_Construction,l_Construction,0)+1,FALSE)"
+        },
+        {
+          "cell": "B6",
+          "formula": "=VLOOKUP(i_Tier,t_Tier,2,FALSE)"
+        },
+        {
+          "cell": "B7",
+          "formula": "=VLOOKUP(i_Deductible,t_Deductible,2,FALSE)"
+        },
+        {
+          "cell": "B8",
+          "formula": "=IF(i_DiscountNewHome,VLOOKUP(A8,t_Credits,2,FALSE),0)"
+        },
+        {
+          "cell": "B9",
+          "formula": "=IF(i_DiscountClaimsFree,VLOOKUP(A9,t_Credits,2,FALSE),0)"
+        },
+        {
+          "cell": "B10",
+          "formula": "=IF(i_DiscountMultiPolicy,VLOOKUP(A10,t_Credits,2,FALSE),0)"
+        },
+        {
+          "cell": "B11",
+          "formula": "=VLOOKUP(i_CoverageJewelry,t_CoverageJewelry,2,FALSE)"
+        },
+        {
+          "cell": "B12",
+          "formula": "=VLOOKUP(i_CoverageLiability,t_CoverageLiability,2,FALSE)"
+        },
+        {
+          "cell": "B15",
+          "formula": "=(PRODUCT(B2:B7)*(1-B8-B9)*(1-B10))+B11+B12+B13"
+        }
+      ],
+      "cross_sheet_references": [],
+      "named_range_references": [
+        {
+          "cell": "B3",
+          "formula": "=IF(i_AOI<=500000,VLOOKUP(i_AOI,t_AOI,2,TRUE),VLOOKUP(i_AOI,t_AOI,2,TRUE)+ROUNDUP((i_AOI-500000)/15000,0)*0.03)",
+          "named_ranges_used": [
+            "i_AOI",
+            "i_AOI",
+            "t_AOI",
+            "i_AOI",
+            "t_AOI",
+            "i_AOI"
+          ]
+        },
+        {
+          "cell": "B4",
+          "formula": "=VLOOKUP(i_Territory,t_Territory,2,FALSE)",
+          "named_ranges_used": [
+            "i_Territory",
+            "t_Territory"
+          ]
+        },
+        {
+          "cell": "B5",
+          "formula": "=VLOOKUP(i_Protection,t_Protection,MATCH(i_Construction,l_Construction,0)+1,FALSE)",
+          "named_ranges_used": [
+            "i_Protection",
+            "t_Protection",
+            "i_Construction",
+            "l_Construction"
+          ]
+        },
+        {
+          "cell": "B6",
+          "formula": "=VLOOKUP(i_Tier,t_Tier,2,FALSE)",
+          "named_ranges_used": [
+            "i_Tier",
+            "t_Tier"
+          ]
+        },
+        {
+          "cell": "B7",
+          "formula": "=VLOOKUP(i_Deductible,t_Deductible,2,FALSE)",
+          "named_ranges_used": [
+            "i_Deductible",
+            "t_Deductible"
+          ]
+        },
+        {
+          "cell": "B8",
+          "formula": "=IF(i_DiscountNewHome,VLOOKUP(A8,t_Credits,2,FALSE),0)",
+          "named_ranges_used": [
+            "i_DiscountNewHome",
+            "A8",
+            "t_Credits"
+          ]
+        },
+        {
+          "cell": "B9",
+          "formula": "=IF(i_DiscountClaimsFree,VLOOKUP(A9,t_Credits,2,FALSE),0)",
+          "named_ranges_used": [
+            "i_DiscountClaimsFree",
+            "A9",
+            "t_Credits"
+          ]
+        },
+        {
+          "cell": "B10",
+          "formula": "=IF(i_DiscountMultiPolicy,VLOOKUP(A10,t_Credits,2,FALSE),0)",
+          "named_ranges_used": [
+            "i_DiscountMultiPolicy",
+            "A10",
+            "t_Credits"
+          ]
+        },
+        {
+          "cell": "B11",
+          "formula": "=VLOOKUP(i_CoverageJewelry,t_CoverageJewelry,2,FALSE)",
+          "named_ranges_used": [
+            "i_CoverageJewelry",
+            "t_CoverageJewelry"
+          ]
+        },
+        {
+          "cell": "B12",
+          "formula": "=VLOOKUP(i_CoverageLiability,t_CoverageLiability,2,FALSE)",
+          "named_ranges_used": [
+            "i_CoverageLiability",
+            "t_CoverageLiability"
+          ]
+        },
+        {
+          "cell": "B15",
+          "formula": "=(PRODUCT(B2:B7)*(1-B8-B9)*(1-B10))+B11+B12+B13",
+          "named_ranges_used": [
+            "B2",
+            "B7",
+            "B8",
+            "B9",
+            "B10",
+            "B11",
+            "B12",
+            "B13"
+          ]
+        }
+      ]
+    },
+    "Tables": {
+      "type": "Lookup Table",
+      "dimensions": "A1:X32",
+      "total_populated_cells": 154,
+      "formula_cells": 0,
+      "hardcoded_value_cells": 154,
+      "formulas": [],
+      "cross_sheet_references": [],
+      "named_range_references": []
+    }
+  },
+  "cross_sheet_dependencies": {
+    "UserInterface": [
+      {
+        "from_cell": "B14",
+        "depends_on_sheet": "Calculations",
+        "depends_on_cell": "B15"
+      }
+    ]
+  }
+}
