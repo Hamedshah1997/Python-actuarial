@@ -1,0 +1,11 @@
+# Core AI
+anthropic>=0.25.0
+
+# Outlook COM interface (Windows only)
+pywin32>=306
+
+# Scheduling
+schedule>=1.2.0
+
+# Environment config
+python-dotenv>=1.0.0
